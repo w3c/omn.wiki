@@ -14,9 +14,8 @@
 
 ## Publications
 
-((todo: e.g. link to a Mendeley group))
+((todo: e.g. link to a public group - such as https://www.zotero.org/groups/omn ))
 
 ## Presentations
 
 ((todo: upload and link presentations, e.g. from TRIDENTCOM 2015))
-
